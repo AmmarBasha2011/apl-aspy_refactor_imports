@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة aspy_refactor_imports للغة APL
 
 مكتبة aspy للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `aspy`.
